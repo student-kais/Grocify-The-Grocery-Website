@@ -4,6 +4,6 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/Grocify-The-Grocery-Website/",
   plugins: [react(), tailwindcss()],
+  base: "/Grocify-The-Grocery-Website/",
 });
